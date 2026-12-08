@@ -22,7 +22,7 @@ namespace Tyuiu.SprintAP.Sprint3.Task5.V16
             Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Вычислить значение функции y = Σ Σ cos(k) + x^2, где i = 1..3,          *");
+            Console.WriteLine("* Вычислить значение функции y = Σ Σ (cos(k) + x^2), где i = 1..3,        *");
             Console.WriteLine("* k = 1..10, при x = 2. Ответ округлить до 3 знаков.                      *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
