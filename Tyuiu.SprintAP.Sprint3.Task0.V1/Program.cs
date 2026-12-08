@@ -19,7 +19,7 @@ namespace Tyuiu.SprintAP.Sprint3.Task0.V1
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, используя цикл for, которая вычисляет сумму         *");
-            Console.WriteLine("* ряда по формуле S = (x^2 * i) + 1 при x = 4.                            *");
+            Console.WriteLine("* ряда по формуле S = (x^2 * i + 1) при x = 4.                            *");
             Console.WriteLine("* Ответ округлить до 3 знаков после запятой.                              *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");

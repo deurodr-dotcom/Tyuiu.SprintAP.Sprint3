@@ -10,10 +10,10 @@ namespace Tyuiu.SprintAP.Sprint3.Task0.V1.Lib
 
             for (int i = startValue; i <= stopValue; i++)
             {
-                sum += Math.Pow(value, 2) * i;
+                sum += Math.Pow(value, 2) * i + 1;
             }
 
-            return Math.Round(sum + 1, 3);
+            return Math.Round(sum, 3);
         }
     }
 }
