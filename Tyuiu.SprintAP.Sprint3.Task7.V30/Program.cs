@@ -10,13 +10,13 @@ namespace Tyuiu.SprintAP.Sprint3.Task7.V30
             int startValue = -5;
             int stopValue = 5;
 
-            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИИПБ-23-1";
+            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
             Console.WriteLine("* Тема: Одномерные массивы                                                *");
             Console.WriteLine("* Задание #7                                                              *");
             Console.WriteLine("* Вариант #30                                                             *");
-            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИБКСб-26-1                             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, которая выводит таблицу значений функции            *");

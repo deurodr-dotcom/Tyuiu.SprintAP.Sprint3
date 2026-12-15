@@ -9,13 +9,13 @@ namespace Tyuiu.SprintAP.Sprint3.Task0.V1
             DataService ds = new DataService();
             int x = 4;
 
-            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИИПБ-23-1";
+            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
             Console.WriteLine("* Тема: Операторы цикла                                                   *");
             Console.WriteLine("* Задание #0                                                              *");
             Console.WriteLine("* Вариант #1                                                              *");
-            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИБКСб-26-1                             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, используя цикл for, которая вычисляет сумму         *");

@@ -10,13 +10,13 @@ namespace Tyuiu.SprintAP.Sprint3.Task6.V30
             int startValue = 11;
             int stopValue = 17;
 
-            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИИПБ-23-1";
+            Console.Title = "Спринт #3 | Выполнил: Alceu. P. R | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
             Console.WriteLine("* Тема: Вложенные циклы                                                   *");
             Console.WriteLine("* Задание #6                                                              *");
             Console.WriteLine("* Вариант #30                                                             *");
-            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИБКСб-26-1                             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, которая ищет среди целых чисел, принадлежащих       *");
